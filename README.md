@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car Maintenance Cost Estimator 🚗💰
 
 A production-grade, standalone web application that estimates future vehicle maintenance costs using intelligent predictive logic.
@@ -48,3 +49,7 @@ This project is optimized for **GitHub Pages**.
 
 ---
 *Built for Advanced Full-Stack Internship Submission.*
+=======
+# car-maintenance-estimator
+Standalone web application to estimate future car maintenance costs based on vehicle age, kilometers driven, brand, and condition, with predictive service insights.
+>>>>>>> 56550ac7b7ae4f224c322986ccd46d7b8386e132
