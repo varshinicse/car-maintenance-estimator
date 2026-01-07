@@ -1,0 +1,41 @@
+[
+    {
+        "type": "mileage",
+        "threshold": 10000,
+        "modulo": 10000,
+        "message": "Major Service (Oil & Filter Change) due soon"
+    },
+    {
+        "type": "mileage",
+        "threshold": 40000,
+        "modulo": 45000,
+        "message": "Expected tire replacement / rotation"
+    },
+    {
+        "type": "mileage",
+        "threshold": 30000,
+        "modulo": 30000,
+        "message": "Brake pad inspection recommended"
+    },
+    {
+        "type": "age",
+        "threshold": 4,
+        "modulo": 4,
+        "message": "Battery health check suggested"
+    },
+    {
+        "type": "age",
+        "threshold": 7,
+        "message": "Suspension components check advised"
+    },
+    {
+        "type": "fuel",
+        "value": "diesel",
+        "message": "Diesel Particulate Filter (DPF) check advised"
+    },
+    {
+        "type": "fuel",
+        "value": "electric",
+        "message": "Battery thermal management system check"
+    }
+]

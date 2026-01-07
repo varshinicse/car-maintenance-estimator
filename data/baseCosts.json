@@ -1,0 +1,87 @@
+[
+    {
+        "id": "maruti",
+        "name": "Maruti Suzuki",
+        "baseMaintenance": 250
+    },
+    {
+        "id": "hyundai",
+        "name": "Hyundai",
+        "baseMaintenance": 350
+    },
+    {
+        "id": "tata",
+        "name": "Tata Motors",
+        "baseMaintenance": 330
+    },
+    {
+        "id": "mahindra",
+        "name": "Mahindra",
+        "baseMaintenance": 370
+    },
+    {
+        "id": "honda",
+        "name": "Honda",
+        "baseMaintenance": 320
+    },
+    {
+        "id": "toyota",
+        "name": "Toyota",
+        "baseMaintenance": 300
+    },
+    {
+        "id": "kia",
+        "name": "Kia",
+        "baseMaintenance": 340
+    },
+    {
+        "id": "volkswagen",
+        "name": "Volkswagen",
+        "baseMaintenance": 600
+    },
+    {
+        "id": "skoda",
+        "name": "Skoda",
+        "baseMaintenance": 620
+    },
+    {
+        "id": "ford",
+        "name": "Ford",
+        "baseMaintenance": 400
+    },
+    {
+        "id": "renault",
+        "name": "Renault",
+        "baseMaintenance": 360
+    },
+    {
+        "id": "nissan",
+        "name": "Nissan",
+        "baseMaintenance": 380
+    },
+    {
+        "id": "mg",
+        "name": "MG",
+        "baseMaintenance": 450
+    },
+    {
+        "id": "jeep",
+        "name": "Jeep",
+        "baseMaintenance": 700
+    },
+    {
+        "id": "bmw",
+        "name": "BMW",
+        "baseMaintenance": 800
+    },
+    {
+        "id": "audi",
+        "name": "Audi",
+        "baseMaintenance": 850
+    },
+    {
+        "id": "mercedes",
+        "name": "Mercedes-Benz",
+        "baseMaintenance": 900
+    }
+]

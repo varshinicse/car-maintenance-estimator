@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Maintenance Estimator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Car Maintenance Estimator</h1>
+            <p class="subtitle">Advanced predictive analytics for vehicle ownership costs</p>
+        </header>
+
+        <div class="grid">
+            <!-- Left: Input Form -->
+            <section class="card">
+                <form id="estimator-form">
+                    <div class="form-group">
+                        <label for="brand">Make / Brand</label>
+                        <select id="brand">
+                            <option value="" disabled selected>Select Brand</option>
+                            <!-- Populated by JS -->
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="year">Year</label>
+                            <input type="number" id="year" placeholder="e.g. 2021" min="1990" max="2026">
+                        </div>
+                        <div class="form-group">
+                            <label for="km">Kilometers</label>
+                            <input type="number" id="km" placeholder="e.g. 45000" min="0">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fuel">Fuel Type</label>
+                        <select id="fuel">
+                            <option value="" disabled selected>Select Fuel</option>
+                            <option value="petrol">Petrol</option>
+                            <option value="diesel">Diesel</option>
+                            <option value="electric">Electric (EV)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="condition">Vehicle Condition</label>
+                        <select id="condition">
+                            <option value="" disabled selected>Select Condition</option>
+                            <option value="excellent">Excellent (Like New)</option>
+                            <option value="good">Good (Minor Wear)</option>
+                            <option value="average">Average (Normal Wear)</option>
+                            <option value="poor">Poor (Visible Repairs Needed)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" id="calculate-btn" class="btn-primary" disabled>
+                        Calculate Estimate
+                    </button>
+
+                    <div style="margin-top: 1.5rem; text-align: center;">
+                        <a href="insights.html"
+                            style="color: var(--primary); text-decoration: none; font-size: 0.9rem;">View Maintenance
+                            Insights &rarr;</a>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Right: Results Dashboard -->
+            <section class="card" id="result-dashboard">
+
+                <!-- Placeholder -->
+                <div id="placeholder-state" class="placeholder">
+                    <span class="placeholder-icon">📊</span>
+                    <h3>Ready to Calculate</h3>
+                    <p>Enter vehicle details to see AI-driven cost estimates.</p>
+                </div>
+
+                <!-- Live Results -->
+                <div id="result-panel" class="hidden">
+                    <div class="result-header">
+                        <span id="risk-badge" class="badge badge-low">Low Risk</span>
+                        <span style="font-size: 0.85rem; color: var(--text-secondary);">Confidence: 92%</span>
+                    </div>
+
+                    <div class="cost-display">
+                        <div>
+                            <span class="currency">$</span>
+                            <span id="monthly-cost" class="amount">0</span>
+                            <span class="per-month">/mo</span>
+                        </div>
+                        <div class="yearly-sub">
+                            Est. $<span id="yearly-cost">0</span> per year
+                        </div>
+                    </div>
+
+                    <div class="breakdown">
+                        <div class="bar-group">
+                            <div class="bar-label"><span>Routine Service</span> <span id="val-routine">$0</span></div>
+                            <div class="track">
+                                <div class="fill fill-routine" id="bar-routine"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-label"><span>Wear & Tear</span> <span id="val-wear">$0</span></div>
+                            <div class="track">
+                                <div class="fill fill-wear" id="bar-wear"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-label"><span>Replacements</span> <span id="val-replace">$0</span></div>
+                            <div class="track">
+                                <div class="fill fill-replace" id="bar-replace"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="insights">
+                        <h4 class="section-title">Predictive Insights</h4>
+                        <div id="insights-list">
+                            <!-- JS Populated -->
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </div>
+
+    <!-- Modular Script Loading -->
+    <script src="js/estimator.js"></script>
+    <script src="js/insights.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
